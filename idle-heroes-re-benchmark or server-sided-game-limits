@@ -1,0 +1,9 @@
+# idle-heroes-re-benchmark
+Testing the limits of reverse engineering &amp; client-side hooks on server-authoritative games (Starting with Idle Heroes).
+
+I'm starting a technical benchmark series to see how far static and dynamic analysis can push modern server-authoritative mobile games, starting with Idle Heroes.
+Since core economy data and battle outcomes are verified server-side, I'm looking to compare notes with anyone who has analyzed recent builds (libil2cpp.so):
+1. What anti-tamper, signature verification, or anti-Frida checks are currently implemented on startup?
+2. How is network traffic encrypted/serialized in recent patches compared to older private server implementations?
+3. Where is the exact boundary between client-trusted UI/animation states and server-rejected battle simulations?
+Any insights, pointers on obfuscation layers, or tooling recommendations for inspecting this architecture would be appreciated.
